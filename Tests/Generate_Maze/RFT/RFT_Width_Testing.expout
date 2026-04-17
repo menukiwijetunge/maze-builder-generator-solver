@@ -1,0 +1,68 @@
+TESTING MODE.
+
+Welcome to MineCraft MazeRunner!
+--------------------------------
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in MineCraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue:
+
+------------- GENERATE MAZE -------------
+1) Read Maze from terminal
+2) Generate Random Maze
+3) Back
+
+Enter Menu item to continue: 
+
+(TESTMODE) You will be teleported to location 4848, 71, 4369.
+Enter the length and width of maze:
+Enter the width: INVALID ENTRY: The width is not a valid positive whole number. Please re-enter.
+INVALID ENTRY: The width is not a valid positive whole number. Please re-enter.
+INVALID ENTRY: The width is not a valid positive whole number. Please re-enter.
+INVALID ENTRY: The width is not a valid positive whole number. Please re-enter.
+INVALID ENTRY: The width is not a valid positive whole number. Please re-enter.
+INVALID ENTRY: The width is not a valid positive whole number. Please re-enter.
+INVALID ENTRY: The width is not a valid positive whole number. Please re-enter.
+INVALID ENTRY: The width is not a valid positive whole number. Please re-enter.
+INVALID ENTRY: The width is not a valid positive whole number. Please re-enter.
+INVALID ENTRY: The width is not a valid positive whole number. Please re-enter.
+ERROR: No input was received. Please enter a valid width. Please re-enter.
+ERROR: No input was received. Please enter a valid width. Please re-enter.
+ERROR: No input was received. Please enter a valid width. Please re-enter.
+INVALID ENTRY: Please enter a width of at least 3. Please re-enter (length and width).
+INVALID ENTRY: Please enter a width of at least 3. Please re-enter (length and width).
+INVALID ENTRY: Please make sure the width is an odd whole number. Please re-enter.
+INVALID ENTRY: Please enter a width of at least 3. Please re-enter (length and width).
+INVALID ENTRY: Input is out of range. Please re-enter.
+INVALID ENTRY: Additional input was found. Please enter only one number. Please re-enter.
+Enter the maze structure (as a grid):
+Would you like to check for any loops or isolations and have them Auto-Fixed? Enter 'yes' or any other to ignore.
+Maze read successfully
+**Printing Maze**
+BasePoint: (4848, 71, 4369)
+Structure:
+x.xxx
+x...x
+x.xxx
+x...x
+x.xxx
+x...x
+xxxxx
+**End Printing Maze**
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in MineCraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue: 
+
+The End!
+

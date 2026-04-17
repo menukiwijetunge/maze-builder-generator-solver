@@ -1,0 +1,41 @@
+NORMAL MODE.
+
+Welcome to MineCraft MazeRunner!
+--------------------------------
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in MineCraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue: 
+1 
+
+------------- GENERATE MAZE -------------
+1) Read Maze from terminal
+2) Generate Random Maze
+3) Back
+
+Enter Menu item to continue: 
+1
+
+In Minecraft, navigate to where you need the maze to be built in Minecraft and type - done:
+done
+Enter the length and width of maze: 
+3 3
+Enter the maze structure (as a grid): 
+x.X
+x.X
+xxx
+Would you like to check for any loops or isolations and have them Auto-Fixed? Enter 'yes' or any other to ignore.
+no
+Maze read successfully
+**Printing Maze**
+BasePoint: (-369, 72, 473)
+Structure:
+x.x
+x.x
+xxx
+**End Printing Maze**

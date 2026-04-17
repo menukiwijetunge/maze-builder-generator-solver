@@ -1,0 +1,109 @@
+Welcome to MineCraft MazeRunner!
+--------------------------------
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in MineCraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue: 
+
+
+------------- GENERATE MAZE -------------
+1) Read Maze from terminal
+2) Generate Random Maze
+3) Back
+
+Enter Menu item to continue:
+
+
+In Minecraft, navigate to where you need the maze
+to be built in Minecraft and type - done:
+
+
+Enter the length and width of maze:
+
+Maze generated successfully
+**Printing maze**
+BasePoint: (500, 100, 500)
+Structure:
+xxxx.xxxx
+xx.xxx.xx
+x..xxx..x
+x...xxx.x
+xxx..x.xx
+xxxx.x..x
+xxx..xx.x
+x.......x
+xxxxxxxxx
+**End Printing Maze**
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in MineCraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue: 
+
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in MineCraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue:
+
+
+------------- SOLVE MAZE -------------
+1) Solve Manually
+2) Show Escape Route
+3) Back
+
+Enter Menu item to continue:
+
+
+------------- SOLVE MAZE -------------
+1) Solve Manually
+2) Show Escape Route
+3) Back
+
+Enter Menu item to continue:
+
+Step[1]: (510, 100, 500)
+Step[2]: (511, 100, 500)
+Step[3]: (511, 100, 501)
+Step[4]: (511, 100, 502)
+Step[5]: (512, 100, 502)
+Step[6]: (513, 100, 502)
+Step[7]: (513, 100, 501)
+Step[8]: (513, 100, 500)
+Step[9]: (514, 100, 500)
+Step[10]: (514, 100, 501)
+Step[11]: (515, 100, 501)
+Step[12]: (516, 100, 501)
+
+------------- SOLVE MAZE -------------
+1) Solve Manually
+2) Show Escape Route
+3) Back
+
+Enter Menu item to continue:
+
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in MineCraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue:
+
+
+The End!
